@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RestoranUygulamasi", "RestoranUygulamasi\RestoranUygulamasi.csproj", "{EA451548-C69C-4F3A-BE2D-ECBDE49E546B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EA451548-C69C-4F3A-BE2D-ECBDE49E546B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA451548-C69C-4F3A-BE2D-ECBDE49E546B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA451548-C69C-4F3A-BE2D-ECBDE49E546B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA451548-C69C-4F3A-BE2D-ECBDE49E546B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9825A179-9DC1-4B2D-8764-26ED6294EC2D}
+	EndGlobalSection
+EndGlobal

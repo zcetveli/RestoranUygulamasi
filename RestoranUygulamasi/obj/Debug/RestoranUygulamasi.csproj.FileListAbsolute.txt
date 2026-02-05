@@ -1,0 +1,13 @@
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\RestoranUygulamasi\RestoranUygulamasi\bin\Debug\RestoranUygulamasi.exe.config
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\RestoranUygulamasi\RestoranUygulamasi\bin\Debug\RestoranUygulamasi.exe
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\RestoranUygulamasi\RestoranUygulamasi\bin\Debug\RestoranUygulamasi.pdb
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\RestoranUygulamasi\RestoranUygulamasi\obj\Debug\RestoranUygulamasi.csproj.AssemblyReference.cache
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\RestoranUygulamasi\RestoranUygulamasi\obj\Debug\RestoranUygulamasi.Form1.resources
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\RestoranUygulamasi\RestoranUygulamasi\obj\Debug\RestoranUygulamasi.Form2.resources
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\RestoranUygulamasi\RestoranUygulamasi\obj\Debug\RestoranUygulamasi.Form3.resources
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\RestoranUygulamasi\RestoranUygulamasi\obj\Debug\RestoranUygulamasi.Properties.Resources.resources
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\RestoranUygulamasi\RestoranUygulamasi\obj\Debug\RestoranUygulamasi.csproj.GenerateResource.cache
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\RestoranUygulamasi\RestoranUygulamasi\obj\Debug\RestoranUygulamasi.csproj.CoreCompileInputs.cache
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\RestoranUygulamasi\RestoranUygulamasi\obj\Debug\RestoranUygulamasi.exe
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\RestoranUygulamasi\RestoranUygulamasi\obj\Debug\RestoranUygulamasi.pdb
+C:\Users\Yazılım\source\repos\Yazilim_Dersleri\Veri_Tabanı_SQL\RestoranUygulamasi\RestoranUygulamasi\obj\Debug\RestoranUygulamasi.exe.config
